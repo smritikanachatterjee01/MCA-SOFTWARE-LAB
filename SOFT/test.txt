@@ -1,0 +1,16 @@
+read x , y , z ;
+type = "scalene";
+
+if (x == y or x == z or y == z)
+    type = "isosceles";
+
+if (x == y and x == z)
+    type = "equilateral";
+
+if (x >= y + z or y >= x + z or z >= x + y)
+    type = "not a triangle";
+
+if (x <= 0 or y <= 0 or z <= 0)
+    type = "invalid inputs";
+
+print type;
